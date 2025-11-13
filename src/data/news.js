@@ -5,7 +5,7 @@ export const newsArticles = [
     excerpt: "Discover the top hair trends for 2024, from bold colors to innovative styles that are taking the fashion world by storm.",
     date: "March 15, 2024",
     category: "Trends",
-    image: "/images/news/2024-trends.jpg"
+    image: "/images/news/1.jfif"
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ export const newsArticles = [
     excerpt: "Learn essential tips and tricks to maintain your human hair wig and extend its lifespan while keeping it looking fresh.",
     date: "March 10, 2024",
     category: "Care Tips",
-    image: "/images/news/wig-care.jpg"
+    image: "/images/news/2.jpg"
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const newsArticles = [
     excerpt: "Explore how the hair industry is embracing sustainability and eco-friendly practices in product manufacturing.",
     date: "March 5, 2024",
     category: "Industry News",
-    image: "/images/news/sustainable-hair.jpg"
+    image: "/images/news/3.jpg"
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const newsArticles = [
     excerpt: "Discover the best protective styles that promote healthy hair growth while keeping your natural hair safe and moisturized.",
     date: "February 28, 2024",
     category: "Hair Care",
-    image: "/images/news/protective-styles.jpg"
+    image: "/images/news/4.jpg"
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ export const newsArticles = [
     excerpt: "Take a look at celebrity hair transformations that have set new trends and inspired millions around the world.",
     date: "February 20, 2024",
     category: "Inspiration",
-    image: "/images/news/celebrity-hair.jpg"
+    image: "/images/news/5.jfif"
   },
   {
     id: 6,
@@ -45,6 +45,6 @@ export const newsArticles = [
     excerpt: "A comprehensive guide to understanding different hair types and textures to help you choose the perfect products.",
     date: "February 15, 2024",
     category: "Education",
-    image: "/images/news/hair-types.jpg"
+    image: "/images/news/6.jpg"
   }
 ];

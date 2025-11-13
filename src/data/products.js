@@ -6,7 +6,7 @@ export const featuredProducts = [
     price: 4500,
     originalPrice: 6000,
     description: "100% Brazilian human hair, natural black color, medium density.",
-    image: "/images/products/brazilian-wave.jpg",
+    image: "/images/products/1.webp",
     rating: 5,
     reviews: 124,
     inStock: true
@@ -17,7 +17,7 @@ export const featuredProducts = [
     category: "human-hair",
     price: 5200,
     description: "Premium Peruvian straight hair, silky smooth texture.",
-    image: "/images/products/peruvian-straight.jpg",
+    image: "/images/products/2.webp",
     rating: 5,
     reviews: 89,
     inStock: true
@@ -28,7 +28,7 @@ export const featuredProducts = [
     category: "synthetic",
     price: 1800,
     description: "Easy-to-maintain synthetic bob wig in various colors.",
-    image: "/images/products/synthetic-bob.jpg",
+    image: "/images/products/3.webp",
     rating: 4,
     reviews: 67,
     inStock: true
@@ -43,7 +43,7 @@ export const allProducts = [
     category: "human-hair",
     price: 4800,
     description: "Luscious Malaysian curly hair, perfect for natural looks.",
-    image: "/images/products/malaysian-curly.jpg",
+    image: "/images/products/4.jpg",
     rating: 5,
     reviews: 156,
     inStock: true
@@ -54,7 +54,7 @@ export const allProducts = [
     category: "care-products",
     price: 1200,
     description: "Complete hair care kit for maintenance and styling.",
-    image: "/images/products/hair-care-kit.jpg",
+    image: "/images/products/5.jfif",
     rating: 4,
     reviews: 203,
     inStock: true
@@ -65,7 +65,7 @@ export const allProducts = [
     category: "human-hair",
     price: 6500,
     description: "Natural hairline lace front wig, undetectable finish.",
-    image: "/images/products/lace-front.jpg",
+    image: "/images/products/6.jfif",
     rating: 5,
     reviews: 78,
     inStock: false
@@ -76,7 +76,7 @@ export const allProducts = [
     category: "extensions",
     price: 3200,
     description: "Clip-in hair extensions, 100% human hair.",
-    image: "/images/products/hair-extensions.jpg",
+    image: "/images/products/7.jfif",
     rating: 4,
     reviews: 145,
     inStock: true
@@ -87,7 +87,7 @@ export const allProducts = [
     category: "accessories",
     price: 800,
     description: "Durable wig stand for proper storage and maintenance.",
-    image: "/images/products/wig-stand.jpg",
+    image: "/images/products/8.webp",
     rating: 4,
     reviews: 92,
     inStock: true

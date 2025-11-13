@@ -60,7 +60,7 @@ const Home = ({ addToCart }) => {
             <div className="feature">
               <div style={{ fontSize: '3rem', marginBottom: '20px' }}>🚚</div>
               <h3>Fast Delivery</h3>
-              <p>Free delivery within Nairobi. Quick and reliable shipping across Kenya.</p>
+              <p>Quick and reliable shipping across Kenya.</p>
             </div>
             <div className="feature">
               <div style={{ fontSize: '3rem', marginBottom: '20px' }}>💝</div>

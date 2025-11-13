@@ -7,7 +7,7 @@ export const hairstyles = [
     duration: "4-6 weeks",
     description: "Beautiful and protective style featuring intricate braiding patterns.",
     bestFor: "Protective styling, low maintenance",
-    image: "/images/styles/goddess-braids.jpg"
+    image: "/images/styles/1.jpg"
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ export const hairstyles = [
     duration: "1-2 years with proper care",
     description: "Natural-looking waves that add volume and movement to your hair.",
     bestFor: "Everyday wear, special occasions",
-    image: "/images/styles/body-wave.jpg"
+    image: "/images/styles/2.jpg"
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ export const hairstyles = [
     duration: "1-2 years",
     description: "Natural afro-textured curls for a bold and beautiful look.",
     bestFor: "Natural hair enthusiasts, fashion statements",
-    image: "/images/styles/kinky-curly.jpg"
+    image: "/images/styles/3.jpg"
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ export const hairstyles = [
     duration: "1-2 years",
     description: "Sleek and sophisticated straight hair with blunt ends.",
     bestFor: "Professional settings, classic looks",
-    image: "/images/styles/straight-blunt.jpg"
+    image: "/images/styles/4.jpg"
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ export const hairstyles = [
     duration: "1-2 years",
     description: "Gradual color transition from dark to light for a modern look.",
     bestFor: "Fashion-forward individuals, color enthusiasts",
-    image: "/images/styles/ombre-balayage.jpg"
+    image: "/images/styles/5.jpg"
   },
   {
     id: 6,
@@ -57,6 +57,6 @@ export const hairstyles = [
     duration: "6 months - 2 years",
     description: "Chic and modern bob cut with face-framing bangs.",
     bestFor: "Short hair lovers, modern styles",
-    image: "/images/styles/bob-bangs.jpg"
+    image: "/images/styles/6.jfif"
   }
 ];

@@ -9,7 +9,7 @@ const Home = ({ addToCart }) => {
       {/* Hero Section */}
       <section className="hero">
         <div className="container">
-          <h1>Discover Your Perfect Hair Style</h1>
+          <h1>Discover Your Perfect Hair Wig</h1>
           <p>Premium quality wigs and hair products that enhance your natural beauty. Shop the latest trends in hair fashion with Wambui's Closet.</p>
           <div className="hero-buttons">
             <Link to="/products" className="btn btn-primary">Shop Now</Link>
